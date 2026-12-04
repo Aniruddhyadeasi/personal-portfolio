@@ -24,7 +24,7 @@ const ticks = Array.from({ length: COUNT }).map((_, i) => {
 })
 
 // Drawn for the left edge; the right edge is the same SVG flipped.
-const Ticks = ({ flip }) => (
+const Ticks = ({ flip = false }: { flip?: boolean }) => (
   <svg
     aria-hidden='true'
     width='170'

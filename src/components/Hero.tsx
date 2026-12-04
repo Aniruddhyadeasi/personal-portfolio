@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react'
 import SilkWaves from './SilkWaves'
 
 // Put these two files in your /public folder (or change the paths)
-const HERO_BG = './background2.png'
+
 const PORTRAIT = './about.png'
 
 // How much of the hero's width the whole name fills on desktop (1 = edge to edge)
